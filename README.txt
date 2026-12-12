@@ -1,4 +1,5 @@
-Energy Control V0.1 – Simulation
-ZIP entpacken. Alle Dateien in das Hauptverzeichnis eines neuen GitHub-Repositories hochladen. Settings > Pages > Deploy from a branch > main / (root) > Save. Die angezeigte HTTPS-Adresse in Chrome auf Android öffnen, Menü > Zum Startbildschirm hinzufügen bzw. App installieren.
-Alternativ index.html lokal im Desktop-Browser öffnen (ohne PWA-Installation).
-Keine Geräteverbindung, keine echten Preise, keine Zugangsdaten. Die Optimierung verwendet 96 Viertelstunden, ein 0,1-kWh-Speicherraster und gleiche Start-/Endenergie. Keine Batterieentladung ins Netz. Tarifwerte und Lastprofile sind Beispiele. Kein selbstlernendes Modell oder Raspberry-Pi-Backend in dieser Version.
+Energy Control V0.2
+Alle Dateien entpacken und im bestehenden GitHub-Repository ersetzen.
+Einstellungen bleiben unter ec01 gespeichert. Quartalstarife sind Testwerte bis zur Eingabe bestätigter Werte. Keine Gerätesteuerung.
+Tibber: Oberfläche erwartet GET ./api/prices mit JSON-Array aus startsAt (ISO-Zeitstempel), total (EUR/kWh), optional energy. Nur lückenlose Viertelstundenwerte. Der lokale Server und die authentifizierte Tibber-Anbindung sind noch nicht implementiert. Keine Tokens auf GitHub speichern.
+Planung verwendet simulierte Last und PV, gleiche Start-/Endladung und keine Batterieeinspeisung. Begründungen sind heuristische Beschreibungen, keine mathematischen Nachweise. Basispreis ist kein reiner Börsenpreis. Bei Live-Preisen Tarifkorrektur nur aktivieren, wenn sie nicht bereits enthalten ist.
